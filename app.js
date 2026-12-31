@@ -270,7 +270,7 @@ stage.addEventListener('touchstart', (e) => {
 stage.addEventListener('touchend', (e) => {
   const t = e.changedTouches[0];
   const dx = t.clientX - tx, dy = t.clientY - ty;
-  if (Date.now() - tt < 700 && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) go(dx < 0 ? 1 : -1);
+  if (Date.now() - tt < 700 && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) go(dx > 0 ? 1 : -1);
 }, { passive: true });
 
 document.querySelector('.prog').addEventListener('click', (e) => {
