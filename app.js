@@ -221,7 +221,7 @@ async function runSearch(q) {
     let i = r.t.indexOf(nq);
     if (i === -1) continue;
     const st = Math.max(0, i - 60), pre = r.t.slice(st, i), post = r.t.slice(i + nq.length, i + nq.length + 90);
-    const head = (st > 0 ? '… ' : '') + pre.replace(/^\S*\s/, '');
+    const head = st > 0 ? '… ' + pre.replace(/^\S+\s+/, '') : pre;
     hits.push({ n: r.n, snip: head, hit: r.t.slice(i, i + nq.length), tail: post.replace(/\s\S*$/, '') + (post.length >= 90 ? ' …' : ''), at: head.length });
     if (hits.length >= 80) break;
   }
