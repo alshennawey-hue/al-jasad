@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الجسد العاري النحيف وقصص أخرى — علي الشناوي</title>
+<meta name="description" content="مجموعة من ١٣ قصة قصيرة بقلم علي الشناوي. الطبعة الإلكترونية الأولى، ديسمبر ٢٠٢٦، PDF في ١٠٣ صفحات. تُتاح مجانًا بموجب رخصة المشاع الإبداعي: نَسْبُ المُصنَّف، غير تجاري، منع الاشتقاق ٤٫٠ دولي.">
+<meta property="og:type" content="book">
+<meta property="og:title" content="الجسد العاري النحيف وقصص أخرى — علي الشناوي">
+<meta property="og:description" content="مجموعة من ١٣ قصة قصيرة بقلم علي الشناوي. الطبعة الإلكترونية الأولى، ديسمبر ٢٠٢٦، ١٠٣ صفحات.">
+<meta property="og:image" content="cover.jpg">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23100f0c'/%3E%3Cpath d='M8 8h7v16H8zM17 8h7v16h-7z' fill='%23efe6d2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader">
+  <div class="ld-title">الجسد العاري النحيف</div>
+  <div class="ld-sub">وقصص أخرى · علي الشناوي</div>
+  <div class="ld-bar"><i id="ldFill"></i></div>
+  <div class="ld-note">بيتفتح… <span id="ldPct">٠٪</span></div>
+</div>
+
+<header id="bar">
+  <button id="btnSearch" class="ic" title="بحث في الكتاب" aria-label="بحث">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+  </button>
+  <div class="title">الجسد العاري النحيف <span>·</span> <em>علي الشناوي</em></div>
+  <div class="tools">
+    <button id="btnFull" class="ic" title="شاشة كاملة" aria-label="شاشة كاملة">
+      <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M15 4h5v5M9 20H4v-5"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="stage">
+  <div id="book">
+    <div class="page" id="left"><div class="inner"></div></div>
+    <div class="page" id="right"><div class="inner"></div></div>
+    <div id="sheetLayer"></div>
+  </div>
+  <button class="nav prev" id="btnPrev" aria-label="السابق">
+    <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+  <button class="nav next" id="btnNext" aria-label="التالي">
+    <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+</main>
+
+<footer id="foot">
+  <div class="prog"><i id="progFill"></i></div>
+  <div class="meta">
+    <span id="counter">١</span>
+    <span class="of">من ١٠٣</span>
+    <span class="dot">·</span>
+    <span class="lic">مجانية برخصة المشاع الإبداعي — نَسْبُ المُصنَّف، غير تجاري، منع الاشتقاق ٤٫٠ دولي</span>
+  </div>
+</footer>
+
+<div id="searchPanel" hidden>
+  <div class="sp-head">
+    <input id="searchInput" type="search" placeholder="دوّر في الكتاب…" autocomplete="off">
+    <button id="searchClose" class="ic" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div id="searchResults"></div>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
